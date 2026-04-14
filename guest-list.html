@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest List | The Curated Union</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-dashboard">
+
+    <div class="dashboard">
+        
+        <aside class="sidebar reveal-left">
+            <div class="sidebar-header">
+                <h2 class="logo">The Union</h2>
+                <span class="countdown">65 Days to Go</span>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="icon">⊞</span> Dashboard</a>
+                <a href="guest-list.html" class="nav-item active"><span class="icon">👥</span> Guest List</a>
+                <a href="budget.html" class="nav-item"><span class="icon">💵</span> Budget</a>
+                <a href="vendors.html" class="nav-item"><span class="icon">🏪</span> Vendors</a>
+                <a href="timeline.html" class="nav-item"><span class="icon">📅</span> Timeline</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+                <a href="#" class="nav-item"><span class="icon">❓</span> Support</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="page-header reveal-up">
+                <div class="header-titles">
+                    <h1>Guest Management</h1>
+                    <p>Refining the atmosphere of your celebration.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">↑ Export List</button>
+                    <button class="btn-primary">+ Add Guest</button>
+                </div>
+            </header>
+
+            <section class="stats-row">
+                
+                <div class="stat-card reveal-up delay-1">
+                    <div class="stat-info">
+                        <span class="stat-label">TOTAL GUESTS</span>
+                        <h2 class="stat-number color-blue">120</h2>
+                    </div>
+                    <div class="stat-icon bg-light-blue">👥</div>
+                    <div class="progress-bar"><div class="progress fill-blue" style="width: 100%;"></div></div>
+                </div>
+
+                <div class="stat-card reveal-up delay-2">
+                    <div class="stat-info">
+                        <span class="stat-label">CONFIRMED</span>
+                        <h2 class="stat-number color-brown">85</h2>
+                    </div>
+                    <div class="stat-icon bg-light-brown">✓</div>
+                    <div class="progress-bar"><div class="progress fill-brown" style="width: 70%;"></div></div>
+                </div>
+
+                <div class="stat-card reveal-up delay-3">
+                    <div class="stat-info">
+                        <span class="stat-label">PENDING</span>
+                        <h2 class="stat-number color-gray">35</h2>
+                    </div>
+                    <div class="stat-icon bg-light-gray">•••</div>
+                    <div class="progress-bar"><div class="progress fill-gray" style="width: 30%;"></div></div>
+                </div>
+            </section>
+
+            <section class="registry-section reveal-up delay-2">
+                <div class="registry-header">
+                    <h3>Guest Registry</h3>
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="Search guests...">
+                    </div>
+                </div>
+
+                <table class="registry-table">
+                    <thead>
+                        <tr>
+                            <th>GUEST NAME</th>
+                            <th>RSVP STATUS</th>
+                            <th>MEAL CHOICE</th>
+                            <th>TABLE</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="guest-profile">
+                                    <div class="avatar bg-avatar-1">EH</div>
+                                    <div class="guest-details">
+                                        <strong>Eleanor H. Sterling</strong>
+                                        <span>eleanor.s@example.com</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge badge-confirmed">✓ Confirmed</span></td>
+                            <td>Herb-Crusted Salmon</td>
+                            <td><strong>Table 04</strong></td>
+                            <td><button class="btn-icon">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="guest-profile">
+                                    <div class="avatar bg-avatar-2">JM</div>
+                                    <div class="guest-details">
+                                        <strong>Julian Montgomery</strong>
+                                        <span>j.mont@example.com</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge badge-pending">⏱ Pending</span></td>
+                            <td>Prime Rib</td>
+                            <td><strong>Unassigned</strong></td>
+                            <td><button class="btn-icon">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="guest-profile">
+                                    <div class="avatar bg-avatar-3">BA</div>
+                                    <div class="guest-details">
+                                        <strong>Beatrice Abbott</strong>
+                                        <span>b.abbott@web.co</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge badge-declined">✕ Declined</span></td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td><button class="btn-icon">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="guest-profile">
+                                    <div class="avatar bg-avatar-4">LD</div>
+                                    <div class="guest-details">
+                                        <strong>Lord Sebastian Deville</strong>
+                                        <span>deville.estates@mail.uk</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge badge-confirmed">✓ Confirmed</span></td>
+                            <td>Wild Mushroom Risotto</td>
+                            <td><strong>Table 01</strong></td>
+                            <td><button class="btn-icon">⋮</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="registry-footer">
+                    <span class="showing-text">Showing 4 of 120 Guests</span>
+                    <div class="pagination">
+                        <button class="page-btn">‹</button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">›</button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="content-footer reveal-up delay-3">
+                <div class="footer-links-row">
+                    <span class="copyright">© 2024 THE CURATED UNION. ALL RIGHTS RESERVED.</span>
+                    <div class="policy-links">
+                        <a href="#">PRIVACY POLICY</a>
+                        <a href="#">TERMS OF SERVICE</a>
+                        <a href="#">COOKIE POLICY</a>
+                    </div>
+                </div>
+
+                <div class="bottom-widgets">
+                    <div class="widget assignment-widget reveal-left">
+                        <p>Automated table assignments are based on social clustering and dietary requirements. You have 12 unassigned guests remaining for current confirmed status.</p>
+                        <div class="widget-actions">
+                            <button class="btn-smart">Smart Assign All</button>
+                            <a href="#" class="link-view">View Floor Plan</a>
+                        </div>
+                    </div>
+                    <div class="widget quote-widget reveal-scale">
+                        <div class="quote-bg" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1000&auto=format&fit=crop');"></div>
+                        <div class="quote-overlay">
+                            <p>"The details are not the details. They make the design."</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>

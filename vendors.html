@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Partners | The Curated Union</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-dashboard">
+
+    <div class="dashboard">
+        <aside class="sidebar fade-in">
+            <div class="sidebar-header">
+                <div class="dash-profile">
+                    <div class="dash-avatar"></div>
+                    <div>
+                        <h2 class="logo">The Union</h2>
+                        <span class="countdown">65 Days to Go</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="icon">⊞</span> Dashboard</a>
+                <a href="guest-list.html" class="nav-item"><span class="icon">👥</span> Guest List</a>
+                <a href="budget.html" class="nav-item"><span class="icon">💵</span> Budget</a>
+                <a href="vendors.html" class="nav-item active"><span class="icon">🏪</span> Vendors</a>
+                <a href="checklist.html" class="nav-item"><span class="icon">☑️</span> Checklist</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+                <a href="#" class="nav-item"><span class="icon">❓</span> Support</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="page-header slide-up">
+                <div class="header-titles">
+                    <h1>Creative Partners</h1>
+                    <p>Curating the team that will bring your vision to life.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">↑ Export Contacts</button>
+                    <button class="btn-primary">+ Add Partner</button>
+                </div>
+            </header>
+
+            <section class="vendor-overview-row slide-up-delayed-1">
+                
+                <div class="dash-card vendor-status-card">
+                    <div class="status-chart-area">
+                        <div class="donut-chart vendor-donut" style="background: conic-gradient(#4a628a 0% 65%, #e0e4eb 65% 90%, #fcf0e4 90% 100%);">
+                            <div class="donut-inner">
+                                <span class="inner-value">12</span>
+                                <span class="inner-label">Total</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="status-legend-area">
+                        <h3>Team Assembly</h3>
+                        <div class="v-legend-item">
+                            <div class="v-leg-label"><div class="dot bg-primary"></div><span>Hired & Retained</span></div>
+                            <strong>8</strong>
+                        </div>
+                        <div class="v-legend-item">
+                            <div class="v-leg-label"><div class="dot bg-gray"></div><span>Pending Contract</span></div>
+                            <strong>3</strong>
+                        </div>
+                        <div class="v-legend-item">
+                            <div class="v-leg-label"><div class="dot bg-gold"></div><span>Sourcing Needed</span></div>
+                            <strong>1</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-card vendor-alert-card">
+                    <div class="card-header-flex">
+                        <h3>Action Required</h3>
+                        <span class="badge-count">2</span>
+                    </div>
+                    <div class="alert-list">
+                        <div class="alert-item">
+                            <span class="icon-warning">!</span>
+                            <div class="alert-text">
+                                <strong>Sign Photography Contract</strong>
+                                <span>Lumiere Photography • Expires in 48h</span>
+                            </div>
+                            <button class="btn-text" style="margin:0; padding:0; color:var(--dash-color-primary);">Review</button>
+                        </div>
+                        <div class="alert-item">
+                            <span class="icon-warning">!</span>
+                            <div class="alert-text">
+                                <strong>Catering Tasting Menu Selection</strong>
+                                <span>Chef's Table • Overdue</span>
+                            </div>
+                            <button class="btn-text" style="margin:0; padding:0; color:var(--dash-color-primary);">Select</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="task-filters slide-up-delayed-2">
+                <button class="filter-btn active">All Partners</button>
+                <button class="filter-btn">Hired</button>
+                <button class="filter-btn">Pending</button>
+                <button class="filter-btn">Action Required <span class="badge-count">2</span></button>
+            </div>
+
+            <section class="vendor-grid slide-up-delayed-3">
+                
+                <div class="vendor-card">
+                    <div class="vendor-card-header">
+                        <div class="v-profile">
+                            <div class="v-avatar bg-avatar-1">FB</div>
+                            <div class="v-title">
+                                <strong>Fiori Botanicals</strong>
+                                <span>Floral Design</span>
+                            </div>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="vendor-badge-row">
+                        <span class="badge badge-confirmed">✓ Retained</span>
+                    </div>
+                    <div class="vendor-contacts">
+                        <div class="contact-line"><span>✉</span> hello@fioribotanicals.com</div>
+                        <div class="contact-line"><span>☏</span> +1 (555) 234-8910</div>
+                    </div>
+                    <div class="vendor-financials">
+                        <div class="v-amount">
+                            <span class="v-label">CONTRACT VALUE</span>
+                            <strong>$6,750</strong>
+                        </div>
+                        <div class="v-status">
+                            <span class="v-label">STATUS</span>
+                            <span class="status-text color-blue">Paid in Full</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vendor-card">
+                    <div class="vendor-card-header">
+                        <div class="v-profile">
+                            <div class="v-avatar" style="background:#f4f6f8; color:#3b5278;">LP</div>
+                            <div class="v-title">
+                                <strong>Lumiere Photography</strong>
+                                <span>Photography & Video</span>
+                            </div>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="vendor-badge-row">
+                        <span class="badge badge-pending">⏱ Pending Contract</span>
+                    </div>
+                    <div class="vendor-contacts">
+                        <div class="contact-line"><span>✉</span> studio@lumiere.com</div>
+                        <div class="contact-line"><span>☏</span> +1 (555) 987-6543</div>
+                    </div>
+                    <div class="vendor-financials">
+                        <div class="v-amount">
+                            <span class="v-label">PROPOSED VALUE</span>
+                            <strong>$4,500</strong>
+                        </div>
+                        <div class="v-status">
+                            <span class="v-label">ACTION</span>
+                            <button class="btn-sm btn-outline">Sign Contract</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vendor-card">
+                    <div class="vendor-card-header">
+                        <div class="v-profile">
+                            <div class="v-avatar bg-avatar-2">GE</div>
+                            <div class="v-title">
+                                <strong>The Grand Estate</strong>
+                                <span>Venue & Accommodations</span>
+                            </div>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="vendor-badge-row">
+                        <span class="badge badge-confirmed">✓ Retained</span>
+                    </div>
+                    <div class="vendor-contacts">
+                        <div class="contact-line"><span>✉</span> events@grandestate.com</div>
+                        <div class="contact-line"><span>☏</span> +1 (555) 111-2233</div>
+                    </div>
+                    <div class="vendor-financials">
+                        <div class="v-amount">
+                            <span class="v-label">CONTRACT VALUE</span>
+                            <strong>$15,000</strong>
+                        </div>
+                        <div class="v-status">
+                            <span class="v-label">NEXT PAYMENT</span>
+                            <span class="status-text color-gold">Due in 14 Days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vendor-card">
+                    <div class="vendor-card-header">
+                        <div class="v-profile">
+                            <div class="v-avatar bg-avatar-4">SS</div>
+                            <div class="v-title">
+                                <strong>Silk & Stitch</strong>
+                                <span>Attire & Tailoring</span>
+                            </div>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="vendor-badge-row">
+                        <span class="badge badge-confirmed">✓ Retained</span>
+                    </div>
+                    <div class="vendor-contacts">
+                        <div class="contact-line"><span>✉</span> fittings@silkstitch.com</div>
+                        <div class="contact-line"><span>☏</span> +1 (555) 444-5566</div>
+                    </div>
+                    <div class="vendor-financials">
+                        <div class="v-amount">
+                            <span class="v-label">CONTRACT VALUE</span>
+                            <strong>$3,200</strong>
+                        </div>
+                        <div class="v-status">
+                            <span class="v-label">STATUS</span>
+                            <span class="status-text color-blue">Paid in Full</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vendor-card border-action">
+                    <div class="vendor-card-header">
+                        <div class="v-profile">
+                            <div class="v-avatar bg-avatar-3">CT</div>
+                            <div class="v-title">
+                                <strong>Chef's Table</strong>
+                                <span>Catering</span>
+                            </div>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="vendor-badge-row">
+                        <span class="badge badge-declined">✕ Action Required</span>
+                    </div>
+                    <div class="vendor-contacts">
+                        <div class="contact-line"><span>✉</span> menu@chefstable.co</div>
+                        <div class="contact-line"><span>☏</span> +1 (555) 777-8899</div>
+                    </div>
+                    <div class="vendor-financials">
+                        <div class="v-amount">
+                            <span class="v-label">EST VALUE</span>
+                            <strong>TBD</strong>
+                        </div>
+                        <div class="v-status">
+                            <span class="v-label">ACTION</span>
+                            <button class="btn-sm btn-primary">Review Menu</button>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

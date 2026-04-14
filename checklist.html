@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning Checklist | The Curated Union</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-dashboard">
+
+    <div class="dashboard">
+        <aside class="sidebar fade-in">
+            <div class="sidebar-header">
+                <div class="dash-profile">
+                    <div class="dash-avatar"></div>
+                    <div>
+                        <h2 class="logo">The Union</h2>
+                        <span class="countdown">65 Days to Go</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="icon">⊞</span> Dashboard</a>
+                <a href="guest-list.html" class="nav-item"><span class="icon">👥</span> Guest List</a>
+                <a href="budget.html" class="nav-item"><span class="icon">💵</span> Budget</a>
+                <a href="vendors.html" class="nav-item"><span class="icon">🏪</span> Vendors</a>
+                <a href="checklist.html" class="nav-item active"><span class="icon">☑️</span> Checklist</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+                <a href="#" class="nav-item"><span class="icon">❓</span> Support</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="page-header slide-up">
+                <div class="header-titles">
+                    <h1>The Master Timeline</h1>
+                    <p>Your curated path to the aisle. Every detail, perfectly sequenced.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">↓ Download PDF</button>
+                    <button class="btn-primary">+ New Task</button>
+                </div>
+            </header>
+
+            <section class="checklist-progress-card slide-up-delayed-1">
+                <div class="progress-stats">
+                    <div class="stat-item">
+                        <span class="stat-val">42</span>
+                        <span class="stat-label">Total Tasks</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-val color-blue">28</span>
+                        <span class="stat-label">Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-val color-gold">14</span>
+                        <span class="stat-label">Remaining</span>
+                    </div>
+                </div>
+                <div class="progress-bar-area">
+                    <div class="progress-text">
+                        <strong>66% Completed</strong>
+                        <span>You are exactly on schedule.</span>
+                    </div>
+                    <div class="progress-bar-container large-bar">
+                        <div class="progress-fill" style="width: 66%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="task-filters slide-up-delayed-2">
+                <button class="filter-btn active">All Tasks</button>
+                <button class="filter-btn">Overdue <span class="badge-count">1</span></button>
+                <button class="filter-btn">10-12 Months Out</button>
+                <button class="filter-btn">6-9 Months Out</button>
+                <button class="filter-btn">Completed</button>
+            </div>
+
+            <section class="task-board slide-up-delayed-3">
+                
+                <div class="task-group">
+                    <div class="group-header">
+                        <h3 class="group-title">10-12 Months Prior</h3>
+                        <span class="group-status">100% Complete</span>
+                    </div>
+                    
+                    <div class="task-list">
+                        <div class="checklist-item completed">
+                            <label class="custom-check-container">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                            </label>
+                            <div class="task-content">
+                                <strong>Determine Wedding Budget</strong>
+                                <span>Draft a preliminary budget and determine financial contributions.</span>
+                            </div>
+                            <div class="task-meta">
+                                <div class="avatar-sm bg-blue">A</div>
+                                <span class="due-date">Done Mar 14</span>
+                            </div>
+                        </div>
+                        
+                        <div class="checklist-item completed">
+                            <label class="custom-check-container">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                            </label>
+                            <div class="task-content">
+                                <strong>Secure Wedding Venue</strong>
+                                <span>Contract signed with The Grand Estate.</span>
+                            </div>
+                            <div class="task-meta">
+                                <span class="due-date">Done Apr 02</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="task-group">
+                    <div class="group-header">
+                        <h3 class="group-title">6-9 Months Prior</h3>
+                        <span class="group-status active">Action Required</span>
+                    </div>
+                    
+                    <div class="task-list">
+                        <div class="checklist-item overdue">
+                            <label class="custom-check-container">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                            <div class="task-content">
+                                <strong>Finalize Guest List</strong>
+                                <span>Gather all mailing addresses for save-the-dates.</span>
+                            </div>
+                            <div class="task-meta">
+                                <span class="pill pill-high">URGENT</span>
+                                <div class="avatar-sm bg-gold">J</div>
+                                <span class="due-date color-overdue">2 days late</span>
+                            </div>
+                        </div>
+
+                        <div class="checklist-item">
+                            <label class="custom-check-container">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                            <div class="task-content">
+                                <strong>Hire Photographer & Videographer</strong>
+                                <span>Review portfolios and sign retainer contracts.</span>
+                            </div>
+                            <div class="task-meta">
+                                <span class="pill pill-med">MEDIUM</span>
+                                <span class="due-date">Due in 5 days</span>
+                            </div>
+                        </div>
+
+                        <div class="checklist-item">
+                            <label class="custom-check-container">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                            <div class="task-content">
+                                <strong>Book Florist</strong>
+                                <span>Send moodboards to Fiori Botanicals for initial proposal.</span>
+                            </div>
+                            <div class="task-meta">
+                                <span class="pill pill-low">LOW</span>
+                                <div class="avatar-sm bg-blue">A</div>
+                                <span class="due-date">Due in 12 days</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

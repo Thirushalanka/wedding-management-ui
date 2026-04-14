@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-Of Timeline | The Curated Union</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-dashboard">
+
+    <div class="dashboard">
+        <aside class="sidebar fade-in">
+            <div class="sidebar-header">
+                <div class="dash-profile">
+                    <div class="dash-avatar"></div>
+                    <div>
+                        <h2 class="logo">The Union</h2>
+                        <span class="countdown">14 Days to Go</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="icon">⊞</span> Dashboard</a>
+                <a href="guest-list.html" class="nav-item"><span class="icon">👥</span> Guest List</a>
+                <a href="budget.html" class="nav-item"><span class="icon">💵</span> Budget</a>
+                <a href="vendors.html" class="nav-item"><span class="icon">🏪</span> Vendors</a>
+                <a href="timeline.html" class="nav-item active"><span class="icon">📅</span> Timeline</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+                <a href="#" class="nav-item"><span class="icon">❓</span> Support</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="page-header slide-up">
+                <div class="header-titles">
+                    <h1>The Run of Show</h1>
+                    <p>Minute-by-minute orchestration of your perfect day.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">↓ Export Itinerary</button>
+                    <button class="btn-primary">+ Add Event</button>
+                </div>
+            </header>
+
+            <div class="timeline-layout">
+                
+                <section class="timeline-main slide-up-delayed-1">
+                    
+                    <div class="task-filters mb-30">
+                        <button class="filter-btn active">Wedding Day</button>
+                        <button class="filter-btn">Rehearsal</button>
+                        <button class="filter-btn">Farewell Brunch</button>
+                    </div>
+
+                    <div class="timeline-wrapper">
+                        <div class="timeline-line"></div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">
+                                <strong>09:00 AM</strong>
+                                <span>120 mins</span>
+                            </div>
+                            <div class="timeline-dot completed"></div>
+                            <div class="timeline-card dash-card">
+                                <div class="t-header">
+                                    <h3 class="t-title">Bridal Party Hair & Makeup</h3>
+                                    <span class="badge badge-confirmed">✓ Completed</span>
+                                </div>
+                                <div class="t-location"><span>📍</span> The Grand Suite, 4th Floor</div>
+                                <div class="t-meta">
+                                    <div class="avatar-stack">
+                                        <div class="avatar-sm bg-gold">A</div>
+                                        <div class="avatar-sm bg-light">M1</div>
+                                        <div class="avatar-sm bg-light">M2</div>
+                                    </div>
+                                    <span class="t-vendor color-blue">Fiori Beauty Co.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">
+                                <strong>01:30 PM</strong>
+                                <span>45 mins</span>
+                            </div>
+                            <div class="timeline-dot active"></div>
+                            <div class="timeline-card dash-card border-active">
+                                <div class="t-header">
+                                    <h3 class="t-title">The First Look</h3>
+                                    <span class="badge badge-pending">⏱ Up Next</span>
+                                </div>
+                                <p class="t-desc">Photographer and videographer to coordinate the reveal. Immediate family to remain in the lobby.</p>
+                                <div class="t-location"><span>📍</span> The Botanical Gardens (South Entrance)</div>
+                                <div class="t-meta">
+                                    <div class="avatar-stack">
+                                        <div class="avatar-sm bg-gold">A</div>
+                                        <div class="avatar-sm bg-blue">J</div>
+                                    </div>
+                                    <span class="t-vendor color-blue">Lumiere Photography</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">
+                                <strong>04:00 PM</strong>
+                                <span>60 mins</span>
+                            </div>
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-card dash-card">
+                                <div class="t-header">
+                                    <h3 class="t-title">Ceremony Commences</h3>
+                                    <span class="pill pill-low">SCHEDULED</span>
+                                </div>
+                                <div class="t-location"><span>📍</span> The Glass Conservatory</div>
+                                <div class="t-meta">
+                                    <span class="t-notes">String Quartet to begin prelude at 3:45 PM.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">
+                                <strong>05:30 PM</strong>
+                                <span>90 mins</span>
+                            </div>
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-card dash-card">
+                                <div class="t-header">
+                                    <h3 class="t-title">Cocktail Hour</h3>
+                                    <span class="pill pill-low">SCHEDULED</span>
+                                </div>
+                                <div class="t-location"><span>📍</span> The West Terrace</div>
+                                <div class="t-meta">
+                                    <span class="t-vendor color-blue">Chef's Table Catering</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <aside class="timeline-sidebar slide-up-delayed-2">
+                    
+                    <div class="dash-card weather-card">
+                        <span class="weather-label">DAY-OF FORECAST</span>
+                        <div class="weather-main">
+                            <span class="weather-icon">⛅</span>
+                            <span class="weather-temp">72°</span>
+                        </div>
+                        <div class="weather-details">
+                            <strong>Partly Cloudy</strong>
+                            <span>Sunset at 7:45 PM</span>
+                        </div>
+                        <p class="weather-note">Perfect conditions for the outdoor conservatory ceremony.</p>
+                    </div>
+
+                    <div class="dash-card vip-card">
+                        <h3>Key Personnel</h3>
+                        <ul class="vip-list">
+                            <li class="vip-item">
+                                <div class="v-avatar bg-avatar-2">MR</div>
+                                <div class="vip-info">
+                                    <strong>Maria Rossi</strong>
+                                    <span>Day-of Coordinator</span>
+                                </div>
+                                <button class="btn-icon">☏</button>
+                            </li>
+                            <li class="vip-item">
+                                <div class="v-avatar bg-avatar-1">SH</div>
+                                <div class="vip-info">
+                                    <strong>Sarah Hayes</strong>
+                                    <span>Maid of Honor</span>
+                                </div>
+                                <button class="btn-icon">☏</button>
+                            </li>
+                            <li class="vip-item">
+                                <div class="v-avatar bg-avatar-4">DT</div>
+                                <div class="vip-info">
+                                    <strong>David Thompson</strong>
+                                    <span>Best Man</span>
+                                </div>
+                                <button class="btn-icon">☏</button>
+                            </li>
+                        </ul>
+                    </div>
+
+                </aside>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

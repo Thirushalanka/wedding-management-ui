@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker | The Curated Union</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-dashboard">
+
+    <div class="dashboard">
+        <aside class="sidebar fade-in">
+            <div class="sidebar-header">
+                <div class="dash-profile">
+                    <div class="dash-avatar"></div>
+                    <div>
+                        <h2 class="logo">The Union</h2>
+                        <span class="countdown">65 Days to Go</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><span class="icon">⊞</span> Dashboard</a>
+                <a href="guest-list.html" class="nav-item"><span class="icon">👥</span> Guest List</a>
+                <a href="budget.html" class="nav-item active"><span class="icon">💵</span> Budget</a>
+                <a href="vendors.html" class="nav-item"><span class="icon">🏪</span> Vendors</a>
+                <a href="timeline.html" class="nav-item"><span class="icon">📅</span> Timeline</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+                <a href="#" class="nav-item"><span class="icon">❓</span> Support</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="page-header slide-up">
+                <div class="header-titles">
+                    <h1>Financial Overview</h1>
+                    <p>Monitor your investment and upcoming obligations.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">↑ Export CSV</button>
+                    <button class="btn-primary">+ Add Expense</button>
+                </div>
+            </header>
+
+            <section class="budget-top-row slide-up-delayed-1">
+                
+                <div class="dash-card overview-card">
+                    <h3>Total Budget Overview</h3>
+                    <div class="overview-main-stats">
+                        <span class="spent-massive">$32,450</span>
+                        <span class="spent-subtitle">of $45,000 total budget</span>
+                    </div>
+                    
+                    <div class="budget-progress-wrap">
+                        <div class="progress-bar-container large-bar">
+                            <div class="progress-fill" style="width: 72%;"></div>
+                        </div>
+                        <span class="progress-pct">72%</span>
+                    </div>
+
+                    <div class="overview-split-stats">
+                        <div class="stat-box">
+                            <span class="box-label">TOTAL BUDGET</span>
+                            <span class="box-value">$45,000</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="box-label">REMAINING</span>
+                            <span class="box-value color-gold">$12,550</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-card payments-card">
+                    <div class="card-header-flex">
+                        <h3>Upcoming Payments</h3>
+                        <a href="#" class="link-view">View All</a>
+                    </div>
+                    <ul class="payment-list">
+                        <li class="payment-item warning">
+                            <div class="pay-info">
+                                <strong>Catering Deposit</strong>
+                                <span class="due-date due-soon">Due in 3 Days</span>
+                            </div>
+                            <div class="pay-action">
+                                <span class="pay-amount">$2,500</span>
+                                <button class="btn-pay">Pay Now</button>
+                            </div>
+                        </li>
+                        <li class="payment-item">
+                            <div class="pay-info">
+                                <strong>Venue Final Installment</strong>
+                                <span class="due-date">Due in 14 Days</span>
+                            </div>
+                            <div class="pay-action">
+                                <span class="pay-amount">$5,000</span>
+                                <span class="pay-status">Pending</span>
+                            </div>
+                        </li>
+                        <li class="payment-item">
+                            <div class="pay-info">
+                                <strong>Florist Retainer</strong>
+                                <span class="due-date">Due in 21 Days</span>
+                            </div>
+                            <div class="pay-action">
+                                <span class="pay-amount">$800</span>
+                                <span class="pay-status">Pending</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="budget-bottom-row slide-up-delayed-2">
+                
+                <div class="dash-card breakdown-card">
+                    <h3>Expense Breakdown</h3>
+                    <div class="breakdown-content">
+                        <div class="donut-container">
+                            <div class="budget-donut" style="background: conic-gradient(#4a628a 0% 35%, #8b6e4e 35% 60%, #1a1a1a 60% 75%, #b0b0b0 75% 100%);">
+                                <div class="donut-inner">
+                                    <span class="inner-label">Total</span>
+                                    <span class="inner-value">100%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="breakdown-legend">
+                            <div class="legend-item">
+                                <div class="leg-info"><div class="dot bg-primary"></div><strong>Venue</strong></div>
+                                <div class="leg-vals"><span>35%</span><strong>$15,750</strong></div>
+                            </div>
+                            <div class="legend-item">
+                                <div class="leg-info"><div class="dot bg-gold"></div><strong>Catering</strong></div>
+                                <div class="leg-vals"><span>25%</span><strong>$11,250</strong></div>
+                            </div>
+                            <div class="legend-item">
+                                <div class="leg-info"><div class="dot bg-dark"></div><strong>Florals</strong></div>
+                                <div class="leg-vals"><span>15%</span><strong>$6,750</strong></div>
+                            </div>
+                            <div class="legend-item">
+                                <div class="leg-info"><div class="dot bg-gray"></div><strong>Attire</strong></div>
+                                <div class="leg-vals"><span>10%</span><strong>$4,500</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-card transactions-card">
+                    <div class="card-header-flex">
+                        <h3>Recent Transactions</h3>
+                        <div class="filter-actions">
+                            <span class="search-icon">🔍</span>
+                            <span class="filter-icon">⋮</span>
+                        </div>
+                    </div>
+                    <table class="registry-table transactions-table">
+                        <thead>
+                            <tr>
+                                <th>DATE</th>
+                                <th>DESCRIPTION</th>
+                                <th>CATEGORY</th>
+                                <th>AMOUNT</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="date-col">Aug 12</td>
+                                <td><strong>Fiori Botanicals</strong></td>
+                                <td class="cat-col">Florals</td>
+                                <td><strong>$1,200</strong></td>
+                                <td><span class="badge badge-paid">✓ Paid</span></td>
+                            </tr>
+                            <tr>
+                                <td class="date-col">Aug 05</td>
+                                <td><strong>The Grand Estate</strong></td>
+                                <td class="cat-col">Venue</td>
+                                <td><strong>$4,500</strong></td>
+                                <td><span class="badge badge-paid">✓ Paid</span></td>
+                            </tr>
+                            <tr>
+                                <td class="date-col">Jul 28</td>
+                                <td><strong>Silk & Stitch</strong></td>
+                                <td class="cat-col">Attire</td>
+                                <td><strong>$3,200</strong></td>
+                                <td><span class="badge badge-pending">⏱ Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td class="date-col">Jul 15</td>
+                                <td><strong>Luminary Photo</strong></td>
+                                <td class="cat-col">Photo/Video</td>
+                                <td><strong>$1,500</strong></td>
+                                <td><span class="badge badge-paid">✓ Paid</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

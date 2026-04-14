@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Couple's Dashboard | The Curated Union</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-dashboard">
+
+    <div class="dashboard">
+        <aside class="sidebar fade-in">
+            <div class="sidebar-header">
+                <div class="dash-profile">
+                    <div class="dash-avatar"></div>
+                    <div>
+                        <h2 class="logo">The Union</h2>
+                        <span class="countdown">65 Days to Go</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active"><span class="icon">⊞</span> Dashboard</a>
+                <a href="guest-list.html" class="nav-item"><span class="icon">👥</span> Guest List</a>
+                <a href="budget.html" class="nav-item"><span class="icon">💵</span> Budget</a>
+                <a href="vendors.html" class="nav-item"><span class="icon">🏪</span> Vendors</a>
+                <a href="timeline.html" class="nav-item"><span class="icon">📅</span> Timeline</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="btn-primary w-100 action-btn">Add Milestone</button>
+                <a href="#" class="nav-item"><span class="icon">⚙️</span> Settings</a>
+                <a href="#" class="nav-item"><span class="icon">❓</span> Support</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="journey-header slide-up">
+                <div class="journey-titles">
+                    <span class="greeting-text">GOOD MORNING, ALEX & JORDAN</span>
+                    <h1>Your Wedding Journey</h1>
+                </div>
+                <div class="journey-date">
+                    <span class="date-label">DATE</span>
+                    <span class="date-value">September 14, 2024</span>
+                </div>
+            </header>
+
+            <section class="widget-row top-row slide-up-delayed-1">
+                <div class="dash-card countdown-card">
+                    <div class="countdown-text">
+                        <span class="card-subtitle">The Final Countdown</span>
+                        <div class="days-block">
+                            <span class="huge-number color-primary">65</span>
+                            <span class="days-label">DAYS TO GO</span>
+                        </div>
+                        <p>Everything is coming together beautifully.<br>You've <strong>completed 72%</strong> of your tasks!</p>
+                    </div>
+                    <div class="countdown-visual">
+                        <div class="donut-chart" style="--percentage: 72%;">
+                            <div class="donut-inner">🤎</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-card budget-card bg-light-gray">
+                    <div class="card-header-flex">
+                        <h3>Budget Tracker</h3>
+                        <span class="header-icon">💳</span>
+                    </div>
+                    <div class="budget-amounts">
+                        <span class="spent-label">SPENT</span>
+                        <div class="amount-values">
+                            <strong>$32,450</strong> <span class="total-budget">/ $45k</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-fill" style="width: 72%;"></div>
+                    </div>
+                    <p class="budget-note">You are within your expected range for the catering and floral arrangements.</p>
+                    <a href="#" class="link-view">View Breakdown ›</a>
+                </div>
+            </section>
+
+            <section class="widget-row bottom-row slide-up-delayed-2">
+                <div class="dash-card rsvp-card">
+                    <div class="card-header-flex">
+                        <h3>Recent RSVPs</h3>
+                        <span class="attending-count">142 ATTENDING</span>
+                    </div>
+                    
+                    <ul class="rsvp-list">
+                        <li class="rsvp-item">
+                            <div class="avatar bg-blue">SM</div>
+                            <div class="rsvp-info">
+                                <strong>Sarah Mitchell + 1</strong>
+                                <span>Confirmed 2h ago</span>
+                            </div>
+                            <span class="pill pill-coming">COMING</span>
+                        </li>
+                        <li class="rsvp-item">
+                            <div class="avatar bg-light">RK</div>
+                            <div class="rsvp-info">
+                                <strong>Robert King</strong>
+                                <span>Confirmed yesterday</span>
+                            </div>
+                            <span class="pill pill-coming">COMING</span>
+                        </li>
+                        <li class="rsvp-item">
+                            <div class="avatar bg-light">JT</div>
+                            <div class="rsvp-info">
+                                <strong>James Thompson</strong>
+                                <span>Regrets sent 2d ago</span>
+                            </div>
+                            <span class="pill pill-declined">DECLINED</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="btn-outline w-100 mt-20">MANAGE GUEST LIST</button>
+                </div>
+
+                <div class="dash-card todos-card">
+                    <div class="card-header-flex">
+                        <h3>Top To-Dos</h3>
+                        <span class="header-icon">☑️</span>
+                    </div>
+
+                    <ul class="todo-list">
+                        <li class="todo-item priority-high">
+                            <input type="checkbox" class="custom-checkbox">
+                            <div class="todo-info">
+                                <strong>Finalize Floral Selection</strong>
+                                <span>PRIORITY: HIGH • DUE IN 3 DAYS</span>
+                            </div>
+                            <button class="btn-icon">⋮</button>
+                        </li>
+                        <li class="todo-item">
+                            <input type="checkbox" class="custom-checkbox">
+                            <div class="todo-info">
+                                <strong>Send Rehearsal Dinner Invites</strong>
+                                <span>DUE IN 5 DAYS</span>
+                            </div>
+                            <button class="btn-icon">⋮</button>
+                        </li>
+                        <li class="todo-item">
+                            <input type="checkbox" class="custom-checkbox">
+                            <div class="todo-info">
+                                <strong>Pick up Wedding Rings</strong>
+                                <span>DUE IN 12 DAYS</span>
+                            </div>
+                            <button class="btn-icon">⋮</button>
+                        </li>
+                    </ul>
+
+                    <div class="todo-footer">
+                        <div class="avatar-stack">
+                            <div class="avatar-sm bg-blue">A</div>
+                            <div class="avatar-sm bg-gold">J</div>
+                        </div>
+                        <a href="#" class="link-view">View All Tasks (24)</a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="content-footer slide-up-delayed-3">
+                <div class="footer-links-row no-border">
+                    <span class="copyright">© 2024 THE CURATED UNION. ALL RIGHTS RESERVED.</span>
+                    <div class="policy-links">
+                        <a href="#">PRIVACY POLICY</a>
+                        <a href="#">TERMS OF SERVICE</a>
+                        <a href="#">COOKIE POLICY</a>
+                    </div>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
